@@ -1,6 +1,6 @@
 TXT by HTML5 UP
 mal101.net | @whatis2u
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+Free for personal and commercial use under the CCA 3.0 license (mal101.net/license)
 
 
 A new, fully responsive portfolio/business style website template. I've been experimenting
